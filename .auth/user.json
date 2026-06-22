@@ -1,0 +1,175 @@
+{
+  "cookies": [
+    {
+      "name": "gingr_subdomain",
+      "value": "qa06",
+      "domain": ".gingrapp.com",
+      "path": "/",
+      "expires": 1816605590.229704,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "gingr_csrf_cookie_name",
+      "value": "203b4d534a35749e5c7b2d9a0462aca5",
+      "domain": ".gingrapp.com",
+      "path": "/",
+      "expires": 1782304793.6021,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "gingr_ci_session",
+      "value": "a%3A4%3A%7Bs%3A10%3A%22session_id%22%3Bs%3A32%3A%22704e1f49471d5cbb4264970bf549ee63%22%3Bs%3A10%3A%22ip_address%22%3Bs%3A14%3A%22157.66.153.197%22%3Bs%3A10%3A%22user_agent%22%3Bs%3A115%3A%22Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F148.0.7778.96+Safari%2F537.36%22%3Bs%3A13%3A%22last_activity%22%3Bi%3A1782045589%3B%7D024c1c267f6231964fcbf4e8182c075e",
+      "domain": ".gingrapp.com",
+      "path": "/",
+      "expires": 1816605608.768832,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.3.984126699.1782045596",
+      "domain": ".qa06.gingrapp.com",
+      "path": "/",
+      "expires": 1816605601.554499,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_gid",
+      "value": "GA1.3.1790477335.1782045596",
+      "domain": ".qa06.gingrapp.com",
+      "path": "/",
+      "expires": 1782132001,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_gat",
+      "value": "1",
+      "domain": ".qa06.gingrapp.com",
+      "path": "/",
+      "expires": 1782045655,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga_JFXJ82F4PL",
+      "value": "GS2.3.s1782045596$o1$g1$t1782045603$j53$l0$h0",
+      "domain": ".qa06.gingrapp.com",
+      "path": "/",
+      "expires": 1816605603.57806,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "m",
+      "value": "ea730d9b-e6cf-44e4-9c27-bcfc664a340bf9fc32",
+      "domain": "m.stripe.com",
+      "path": "/",
+      "expires": 1816605607.209599,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__stripe_mid",
+      "value": "72135d66-ee25-448e-8fb4-3ce3a29e642b243c96",
+      "domain": ".qa06.gingrapp.com",
+      "path": "/",
+      "expires": 1813581608,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "__stripe_sid",
+      "value": "54a81cf1-a99e-4437-88d6-9448e0c4c23f4126cf",
+      "domain": ".qa06.gingrapp.com",
+      "path": "/",
+      "expires": 1782047408,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://qa06.gingrapp.com",
+      "localStorage": [
+        {
+          "name": "uc_user_interaction",
+          "value": "false"
+        },
+        {
+          "name": "resetTimer",
+          "value": "1782045603479"
+        },
+        {
+          "name": "_pendo_guides_blocked.af78d3f9-caa3-4da5-ae9e-7715dede3510",
+          "value": "{\"ttl\":1782059999406,\"value\":\"0\"}"
+        },
+        {
+          "name": "pos-posdeviceid",
+          "value": "\"pos-sz4nf61roos\""
+        },
+        {
+          "name": "_pendo___sg__.af78d3f9-caa3-4da5-ae9e-7715dede3510",
+          "value": "{}"
+        },
+        {
+          "name": "uc_ccpa",
+          "value": "{\"ccpaString\":\"1-N-\",\"timestamp\":1782045601561}"
+        },
+        {
+          "name": "_pendo_visitorId.af78d3f9-caa3-4da5-ae9e-7715dede3510",
+          "value": "{\"ttl\":1790685606165,\"value\":\"qa06_1\"}"
+        },
+        {
+          "name": "qa06:1:pageHistory",
+          "value": "[{\"url\":\"https://qa06.gingrapp.com/help/setup\",\"title\":\"Onboarding Resources\",\"at\":\"1782045595\"},{\"url\":\"https://qa06.gingrapp.com/dashboard\",\"title\":\"Dashboard\",\"at\":\"1782045603\"}]"
+        },
+        {
+          "name": "pusherTransportEncrypted",
+          "value": "{\"timestamp\":1782045606771,\"transport\":\"ws\",\"latency\":673}"
+        },
+        {
+          "name": "_pendo_meta.af78d3f9-caa3-4da5-ae9e-7715dede3510",
+          "value": "{\"ttl\":1790685598941,\"value\":387389691}"
+        },
+        {
+          "name": "_pendo_accountId.af78d3f9-caa3-4da5-ae9e-7715dede3510",
+          "value": "{\"ttl\":1790685606165,\"value\":\"9865\"}"
+        },
+        {
+          "name": "uc_ui_version",
+          "value": "3.102.0"
+        },
+        {
+          "name": "_pendo_utm.af78d3f9-caa3-4da5-ae9e-7715dede3510",
+          "value": "{\"referrer\":\"qa06.gingrapp.com\"}"
+        },
+        {
+          "name": "uc_usprivacy",
+          "value": "1-N-"
+        },
+        {
+          "name": "uc_settings",
+          "value": "{\"controllerId\":\"313ff8af0d66c547cbf6fba3feecb4b07b4d65fa7f02b03b6ac69f6a287db9da\",\"id\":\"PWBx2fXPT-d_YX\",\"language\":\"en\",\"services\":[{\"history\":[{\"action\":\"onNonEURegion\",\"language\":\"en\",\"status\":true,\"timestamp\":1782045601695,\"type\":\"implicit\",\"versions\":{\"application\":\"SDK-4.62.3\",\"service\":\"4.2.4\",\"settings\":\"4.1.39\"}}],\"id\":\"Sy7BcNo_ib7\",\"processorId\":\"a02b50243a6dddd215d0d8ed176b3fa1d358b3fe5a2e9592c4b1b07a43d49f45\",\"status\":true},{\"history\":[{\"action\":\"onNonEURegion\",\"language\":\"en\",\"status\":true,\"timestamp\":1782045601695,\"type\":\"implicit\",\"versions\":{\"application\":\"SDK-4.62.3\",\"service\":\"40.18.46\",\"settings\":\"4.1.39\"}}],\"id\":\"H1Vl5NidjWX\",\"processorId\":\"543cf1ea9579fc3c9e1132fdd15154f76649129381968e4c515eac14f2fe52a8\",\"status\":true}],\"version\":\"4.1.39\"}"
+        },
+        {
+          "name": "_pendo_sessionId.af78d3f9-caa3-4da5-ae9e-7715dede3510",
+          "value": "{\"sessionId\":\"tsQL4HCC1JYrXL4i\",\"timestamp\":1782045606168}"
+        }
+      ]
+    }
+  ]
+}
